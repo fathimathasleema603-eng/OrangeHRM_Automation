@@ -1,0 +1,676 @@
+2026-11-30 17:58:25,139 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 17:58:25,139 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 17:58:25,141 - INFO -  * Restarting with stat
+2026-11-30 17:58:26,125 - WARNING -  * Debugger is active!
+2026-11-30 17:58:26,138 - INFO -  * Debugger PIN: 413-095-041
+2026-11-30 17:59:48,070 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 17:59:48,071 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 17:59:48,073 - INFO -  * Restarting with stat
+2026-11-30 17:59:49,349 - WARNING -  * Debugger is active!
+2026-11-30 17:59:49,361 - INFO -  * Debugger PIN: 655-831-688
+2026-11-30 18:00:57,594 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 18:00:57,594 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 18:00:57,595 - INFO -  * Restarting with stat
+2026-11-30 18:00:58,373 - WARNING -  * Debugger is active!
+2026-11-30 18:00:58,393 - INFO -  * Debugger PIN: 655-831-688
+2026-11-30 18:02:16,914 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 18:02:16,914 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 18:02:16,916 - INFO -  * Restarting with stat
+2026-11-30 18:02:18,255 - WARNING -  * Debugger is active!
+2026-11-30 18:02:18,272 - INFO -  * Debugger PIN: 413-095-041
+2026-11-30 18:02:29,349 - INFO - 127.0.0.1 - - [30/Nov/2026 18:02:29] "HEAD / HTTP/1.1" 200 -
+2026-11-30 18:03:34,074 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 18:03:34,074 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 18:03:34,075 - INFO -  * Restarting with stat
+2026-11-30 18:03:34,847 - WARNING -  * Debugger is active!
+2026-11-30 18:03:34,862 - INFO -  * Debugger PIN: 655-831-688
+2026-11-30 19:21:14,936 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 19:21:14,937 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 19:21:14,939 - INFO -  * Restarting with stat
+2026-11-30 19:21:15,808 - WARNING -  * Debugger is active!
+2026-11-30 19:21:15,825 - INFO -  * Debugger PIN: 655-831-688
+2026-11-30 19:22:36,854 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 19:22:36,855 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 19:22:36,860 - INFO -  * Restarting with stat
+2026-11-30 19:22:37,652 - WARNING -  * Debugger is active!
+2026-11-30 19:22:37,666 - INFO -  * Debugger PIN: 655-831-688
+2026-11-30 19:27:29,665 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 19:27:29,666 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 19:28:16,117 - INFO - 127.0.0.1 - - [30/Nov/2026 19:28:16] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+2026-11-30 19:28:16,190 - INFO - 127.0.0.1 - - [30/Nov/2026 19:28:16] "GET /static/style.css HTTP/1.1" 200 -
+2026-11-30 19:28:16,224 - INFO - 127.0.0.1 - - [30/Nov/2026 19:28:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-11-30 19:29:03,548 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 19:29:03,548 - INFO - Launching Chrome browser
+2026-11-30 19:29:06,788 - INFO - Opening OrangeHRM website
+2026-11-30 19:29:11,038 - INFO - Entering login credentials
+2026-11-30 19:29:25,252 - INFO - Login successful
+2026-11-30 19:29:25,253 - INFO - Navigating to PIM module
+2026-11-30 19:29:32,681 - INFO - PIM module opened
+2026-11-30 19:29:32,681 - INFO - Opening Add Employee page
+2026-11-30 19:29:52,991 - ERROR - Automation failed
+Traceback (most recent call last):
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 151, in run_automation
+    wait.until(
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x000000010bd206fa chromedriver + 7001850
+1   chromedriver                        0x000000010b6e8365 chromedriver + 480101
+2   chromedriver                        0x000000010b73d36b chromedriver + 828267
+3   chromedriver                        0x000000010b73d6b1 chromedriver + 829105
+4   chromedriver                        0x000000010b789a74 chromedriver + 1141364
+5   chromedriver                        0x000000010b786bdf chromedriver + 1129439
+6   chromedriver                        0x000000010b730944 chromedriver + 776516
+7   chromedriver                        0x000000010b731711 chromedriver + 780049
+8   chromedriver                        0x000000010bce0097 chromedriver + 6738071
+9   chromedriver                        0x000000010bce4596 chromedriver + 6755734
+10  chromedriver                        0x000000010bcc0b14 chromedriver + 6609684
+11  chromedriver                        0x000000010bce5012 chromedriver + 6758418
+12  chromedriver                        0x000000010bcb07f0 chromedriver + 6543344
+13  chromedriver                        0x000000010bd0c7a8 chromedriver + 6920104
+14  chromedriver                        0x000000010bd0c93c chromedriver + 6920508
+15  chromedriver                        0x000000010bd20311 chromedriver + 7000849
+16  libsystem_pthread.dylib             0x00007ff8122604e1 _pthread_start + 125
+17  libsystem_pthread.dylib             0x00007ff81225bf6b thread_start + 15
+
+2026-11-30 19:29:53,000 - INFO - Starting logout process
+2026-11-30 19:30:02,045 - INFO - Logout successful
+2026-11-30 19:30:02,274 - INFO - Chrome browser closed
+2026-11-30 19:30:02,274 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 19:30:02,276 - INFO - 127.0.0.1 - - [30/Nov/2026 19:30:02] "POST /?utm_source=chatgpt.com HTTP/1.1" 200 -
+2026-11-30 19:30:02,293 - INFO - 127.0.0.1 - - [30/Nov/2026 19:30:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 19:31:54,409 - INFO - 127.0.0.1 - - [30/Nov/2026 19:31:54] "GET / HTTP/1.1" 200 -
+2026-11-30 19:31:54,438 - INFO - 127.0.0.1 - - [30/Nov/2026 19:31:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 19:32:31,861 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 19:32:31,861 - INFO - Launching Chrome browser
+2026-11-30 19:32:34,249 - INFO - Opening OrangeHRM website
+2026-11-30 19:32:39,208 - INFO - Entering login credentials
+2026-11-30 19:32:44,045 - INFO - Login successful
+2026-11-30 19:32:44,045 - INFO - Navigating to PIM module
+2026-11-30 19:32:46,102 - INFO - PIM module opened
+2026-11-30 19:32:46,103 - INFO - Opening Add Employee page
+2026-11-30 19:33:06,341 - ERROR - Automation failed
+Traceback (most recent call last):
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 151, in run_automation
+    wait.until(
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x0000000106b6f6fa chromedriver + 7001850
+1   chromedriver                        0x0000000106537365 chromedriver + 480101
+2   chromedriver                        0x000000010658c36b chromedriver + 828267
+3   chromedriver                        0x000000010658c6b1 chromedriver + 829105
+4   chromedriver                        0x00000001065d8a74 chromedriver + 1141364
+5   chromedriver                        0x00000001065d5bdf chromedriver + 1129439
+6   chromedriver                        0x000000010657f944 chromedriver + 776516
+7   chromedriver                        0x0000000106580711 chromedriver + 780049
+8   chromedriver                        0x0000000106b2f097 chromedriver + 6738071
+9   chromedriver                        0x0000000106b33596 chromedriver + 6755734
+10  chromedriver                        0x0000000106b0fb14 chromedriver + 6609684
+11  chromedriver                        0x0000000106b34012 chromedriver + 6758418
+12  chromedriver                        0x0000000106aff7f0 chromedriver + 6543344
+13  chromedriver                        0x0000000106b5b7a8 chromedriver + 6920104
+14  chromedriver                        0x0000000106b5b93c chromedriver + 6920508
+15  chromedriver                        0x0000000106b6f311 chromedriver + 7000849
+16  libsystem_pthread.dylib             0x00007ff8122604e1 _pthread_start + 125
+17  libsystem_pthread.dylib             0x00007ff81225bf6b thread_start + 15
+
+2026-11-30 19:33:06,343 - INFO - Starting logout process
+2026-11-30 19:33:08,429 - INFO - Logout successful
+2026-11-30 19:33:08,640 - INFO - Chrome browser closed
+2026-11-30 19:33:08,640 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 19:33:08,641 - INFO - 127.0.0.1 - - [30/Nov/2026 19:33:08] "POST / HTTP/1.1" 200 -
+2026-11-30 19:33:08,665 - INFO - 127.0.0.1 - - [30/Nov/2026 19:33:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:18:11,323 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 20:18:11,325 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 20:18:26,011 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 20:18:26,012 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 20:18:26,014 - INFO -  * Restarting with stat
+2026-11-30 20:18:26,908 - WARNING -  * Debugger is active!
+2026-11-30 20:18:26,922 - INFO -  * Debugger PIN: 655-831-688
+2026-11-30 20:18:43,042 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 20:18:43,042 - INFO - Launching Chrome
+2026-11-30 20:18:45,583 - INFO - Opening OrangeHRM
+2026-11-30 20:18:47,602 - INFO - Logging into OrangeHRM
+2026-11-30 20:19:00,300 - INFO - Login successful
+2026-11-30 20:19:00,300 - INFO - Opening PIM module
+2026-11-30 20:19:05,380 - INFO - PIM module opened
+2026-11-30 20:19:05,380 - INFO - Opening Add Employee page
+2026-11-30 20:19:10,091 - INFO - Add Employee page opened successfully
+2026-11-30 20:19:10,230 - INFO - Entering employee details
+2026-11-30 20:19:10,494 - INFO - Entering Employee ID
+2026-11-30 20:19:10,527 - INFO - Automatically generated Employee ID: 0492
+2026-11-30 20:19:10,638 - ERROR - Automation failed during: Entering Employee ID
+Traceback (most recent call last):
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 258, in run_automation
+    raise Exception(
+Exception: Dashboard Employee ID could not be entered correctly
+2026-11-30 20:19:10,644 - INFO - Starting logout process
+2026-11-30 20:19:19,275 - INFO - Logout successful
+2026-11-30 20:19:19,461 - INFO - Chrome browser closed
+2026-11-30 20:19:19,462 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 20:19:19,483 - INFO - 127.0.0.1 - - [30/Nov/2026 20:19:19] "POST / HTTP/1.1" 200 -
+2026-11-30 20:19:19,534 - INFO - 127.0.0.1 - - [30/Nov/2026 20:19:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:19:56,930 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 20:19:56,930 - INFO - Launching Chrome
+2026-11-30 20:19:59,554 - INFO - Opening OrangeHRM
+2026-11-30 20:20:02,451 - INFO - Logging into OrangeHRM
+2026-11-30 20:20:05,685 - INFO - Login successful
+2026-11-30 20:20:05,685 - INFO - Opening PIM module
+2026-11-30 20:20:07,280 - INFO - PIM module opened
+2026-11-30 20:20:07,280 - INFO - Opening Add Employee page
+2026-11-30 20:20:08,472 - INFO - Add Employee page opened successfully
+2026-11-30 20:20:08,613 - INFO - Entering employee details
+2026-11-30 20:20:08,916 - INFO - Entering Employee ID
+2026-11-30 20:20:08,948 - INFO - Automatically generated Employee ID: 0496
+2026-11-30 20:20:09,053 - ERROR - Automation failed during: Entering Employee ID
+Traceback (most recent call last):
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 258, in run_automation
+    raise Exception(
+Exception: Dashboard Employee ID could not be entered correctly
+2026-11-30 20:20:09,053 - INFO - Starting logout process
+2026-11-30 20:20:10,997 - INFO - Logout successful
+2026-11-30 20:20:11,200 - INFO - Chrome browser closed
+2026-11-30 20:20:11,200 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 20:20:11,202 - INFO - 127.0.0.1 - - [30/Nov/2026 20:20:11] "POST / HTTP/1.1" 200 -
+2026-11-30 20:20:11,223 - INFO - 127.0.0.1 - - [30/Nov/2026 20:20:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:31:13,193 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 20:31:13,194 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 20:31:37,847 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 20:31:37,848 - INFO - Launching Chrome
+2026-11-30 20:31:41,236 - INFO - Opening OrangeHRM
+2026-11-30 20:31:44,087 - INFO - Logging into OrangeHRM
+2026-11-30 20:31:46,863 - INFO - Login successful
+2026-11-30 20:31:46,863 - INFO - Opening PIM module
+2026-11-30 20:31:48,513 - INFO - PIM module opened
+2026-11-30 20:31:48,513 - INFO - Opening Add Employee page
+2026-11-30 20:31:49,650 - INFO - Add Employee page opened
+2026-11-30 20:31:49,793 - INFO - Entering employee names
+2026-11-30 20:31:50,107 - INFO - Employee names entered
+2026-11-30 20:31:50,107 - INFO - Reading generated Employee ID
+2026-11-30 20:31:50,146 - INFO - OrangeHRM generated Employee ID: 0560
+2026-11-30 20:31:50,147 - INFO - Saving employee record
+2026-11-30 20:31:50,248 - INFO - Verifying employee creation
+2026-11-30 20:31:55,511 - INFO - Employee creation verified: 0560
+2026-11-30 20:31:55,629 - INFO - Opening Employee List
+2026-11-30 20:32:20,974 - ERROR - Automation failed during: Opening Employee List
+Traceback (most recent call last):
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 332, in run_automation
+    wait.until(
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x000000010443e6fa chromedriver + 7001850
+1   chromedriver                        0x0000000103e06365 chromedriver + 480101
+2   chromedriver                        0x0000000103e5b36b chromedriver + 828267
+3   chromedriver                        0x0000000103e5b6b1 chromedriver + 829105
+4   chromedriver                        0x0000000103ea7a74 chromedriver + 1141364
+5   chromedriver                        0x0000000103ea4bdf chromedriver + 1129439
+6   chromedriver                        0x0000000103e4e944 chromedriver + 776516
+7   chromedriver                        0x0000000103e4f711 chromedriver + 780049
+8   chromedriver                        0x00000001043fe097 chromedriver + 6738071
+9   chromedriver                        0x0000000104402596 chromedriver + 6755734
+10  chromedriver                        0x00000001043deb14 chromedriver + 6609684
+11  chromedriver                        0x0000000104403012 chromedriver + 6758418
+12  chromedriver                        0x00000001043ce7f0 chromedriver + 6543344
+13  chromedriver                        0x000000010442a7a8 chromedriver + 6920104
+14  chromedriver                        0x000000010442a93c chromedriver + 6920508
+15  chromedriver                        0x000000010443e311 chromedriver + 7000849
+16  libsystem_pthread.dylib             0x00007ff8122604e1 _pthread_start + 125
+17  libsystem_pthread.dylib             0x00007ff81225bf6b thread_start + 15
+
+2026-11-30 20:32:20,982 - INFO - Starting logout process
+2026-11-30 20:32:22,959 - INFO - Logout successful
+2026-11-30 20:32:23,203 - INFO - Chrome browser closed
+2026-11-30 20:32:23,203 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 20:32:23,226 - INFO - 127.0.0.1 - - [30/Nov/2026 20:32:23] "POST / HTTP/1.1" 200 -
+2026-11-30 20:32:23,280 - INFO - 127.0.0.1 - - [30/Nov/2026 20:32:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:33:01,736 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 20:33:01,736 - INFO - Launching Chrome
+2026-11-30 20:33:04,141 - INFO - Opening OrangeHRM
+2026-11-30 20:33:08,632 - INFO - Logging into OrangeHRM
+2026-11-30 20:33:11,196 - INFO - Login successful
+2026-11-30 20:33:11,196 - INFO - Opening PIM module
+2026-11-30 20:33:13,083 - INFO - PIM module opened
+2026-11-30 20:33:13,084 - INFO - Opening Add Employee page
+2026-11-30 20:33:14,280 - INFO - Add Employee page opened
+2026-11-30 20:33:14,426 - INFO - Entering employee names
+2026-11-30 20:33:14,704 - INFO - Employee names entered
+2026-11-30 20:33:14,705 - INFO - Reading generated Employee ID
+2026-11-30 20:33:14,745 - INFO - OrangeHRM generated Employee ID: 0561
+2026-11-30 20:33:14,745 - INFO - Saving employee record
+2026-11-30 20:33:14,849 - INFO - Verifying employee creation
+2026-11-30 20:33:20,158 - INFO - Employee creation verified: 0561
+2026-11-30 20:33:20,300 - INFO - Opening Employee List
+2026-11-30 20:33:45,682 - ERROR - Automation failed during: Opening Employee List
+Traceback (most recent call last):
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 332, in run_automation
+    wait.until(
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x0000000107d636fa chromedriver + 7001850
+1   chromedriver                        0x000000010772b365 chromedriver + 480101
+2   chromedriver                        0x000000010778036b chromedriver + 828267
+3   chromedriver                        0x00000001077806b1 chromedriver + 829105
+4   chromedriver                        0x00000001077cca74 chromedriver + 1141364
+5   chromedriver                        0x00000001077c9bdf chromedriver + 1129439
+6   chromedriver                        0x0000000107773944 chromedriver + 776516
+7   chromedriver                        0x0000000107774711 chromedriver + 780049
+8   chromedriver                        0x0000000107d23097 chromedriver + 6738071
+9   chromedriver                        0x0000000107d27596 chromedriver + 6755734
+10  chromedriver                        0x0000000107d03b14 chromedriver + 6609684
+11  chromedriver                        0x0000000107d28012 chromedriver + 6758418
+12  chromedriver                        0x0000000107cf37f0 chromedriver + 6543344
+13  chromedriver                        0x0000000107d4f7a8 chromedriver + 6920104
+14  chromedriver                        0x0000000107d4f93c chromedriver + 6920508
+15  chromedriver                        0x0000000107d63311 chromedriver + 7000849
+16  libsystem_pthread.dylib             0x00007ff8122604e1 _pthread_start + 125
+17  libsystem_pthread.dylib             0x00007ff81225bf6b thread_start + 15
+
+2026-11-30 20:33:45,684 - INFO - Starting logout process
+2026-11-30 20:33:47,793 - INFO - Logout successful
+2026-11-30 20:33:48,032 - INFO - Chrome browser closed
+2026-11-30 20:33:48,032 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 20:33:48,034 - INFO - 127.0.0.1 - - [30/Nov/2026 20:33:48] "POST / HTTP/1.1" 200 -
+2026-11-30 20:33:48,054 - INFO - 127.0.0.1 - - [30/Nov/2026 20:33:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:38:21,162 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 20:38:21,162 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 20:39:05,561 - INFO - 127.0.0.1 - - [30/Nov/2026 20:39:05] "GET / HTTP/1.1" 200 -
+2026-11-30 20:39:05,596 - INFO - 127.0.0.1 - - [30/Nov/2026 20:39:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:39:24,747 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 20:39:35,448 - INFO - Login successful
+2026-11-30 20:39:37,025 - INFO - PIM module opened
+2026-11-30 20:39:38,623 - INFO - Employee names entered
+2026-11-30 20:39:38,661 - INFO - Generated Employee ID: 0569
+2026-11-30 20:39:44,015 - INFO - Employee creation verified
+2026-11-30 20:39:44,164 - INFO - Opening Employee List
+2026-11-30 20:39:45,216 - INFO - Employee List opened successfully
+2026-11-30 20:39:45,960 - ERROR - Automation failed during: Waiting for employee search result
+Traceback (most recent call last):
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 413, in run_automation
+    matched_row = wait.until(find_employee_row)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/support/wait.py", line 112, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 389, in find_employee_row
+    values = [
+             ^
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/automation.py", line 390, in <listcomp>
+    cell.text.strip()
+    ^^^^^^^^^
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/remote/webelement.py", line 108, in text
+    return self._execute(Command.GET_ELEMENT_TEXT)["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/remote/webelement.py", line 532, in _execute
+    return self._parent.execute(command, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+  File "/Users/shahulhameed/Desktop/OrangeHRM_Automation/venv/lib/python3.11/site-packages/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=150.0.7871.125); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+0   chromedriver                        0x000000010b6a66fa chromedriver + 7001850
+1   chromedriver                        0x000000010b06e365 chromedriver + 480101
+2   chromedriver                        0x000000010b0753bb chromedriver + 508859
+3   chromedriver                        0x000000010b077c86 chromedriver + 519302
+4   chromedriver                        0x000000010b077d53 chromedriver + 519507
+5   chromedriver                        0x000000010b0beef4 chromedriver + 810740
+6   chromedriver                        0x000000010b0b8148 chromedriver + 782664
+7   chromedriver                        0x000000010b10cbdf chromedriver + 1129439
+8   chromedriver                        0x000000010b0b6944 chromedriver + 776516
+9   chromedriver                        0x000000010b0b7711 chromedriver + 780049
+10  chromedriver                        0x000000010b666097 chromedriver + 6738071
+11  chromedriver                        0x000000010b66a596 chromedriver + 6755734
+12  chromedriver                        0x000000010b646b14 chromedriver + 6609684
+13  chromedriver                        0x000000010b66b012 chromedriver + 6758418
+14  chromedriver                        0x000000010b6367f0 chromedriver + 6543344
+15  chromedriver                        0x000000010b6927a8 chromedriver + 6920104
+16  chromedriver                        0x000000010b69293c chromedriver + 6920508
+17  chromedriver                        0x000000010b6a6311 chromedriver + 7000849
+18  libsystem_pthread.dylib             0x00007ff8122604e1 _pthread_start + 125
+19  libsystem_pthread.dylib             0x00007ff81225bf6b thread_start + 15
+
+2026-11-30 20:39:46,065 - ERROR - Failed URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-11-30 20:39:48,160 - INFO - Logout successful
+2026-11-30 20:39:48,412 - INFO - Chrome browser closed
+2026-11-30 20:39:48,412 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 20:39:48,419 - INFO - 127.0.0.1 - - [30/Nov/2026 20:39:48] "POST / HTTP/1.1" 200 -
+2026-11-30 20:39:48,475 - INFO - 127.0.0.1 - - [30/Nov/2026 20:39:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:46:07,859 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 20:46:07,859 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 20:46:44,245 - INFO - 127.0.0.1 - - [30/Nov/2026 20:46:44] "GET / HTTP/1.1" 200 -
+2026-11-30 20:46:44,286 - INFO - 127.0.0.1 - - [30/Nov/2026 20:46:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 20:47:14,896 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 20:47:14,896 - INFO - Launching Chrome
+2026-11-30 20:47:17,474 - INFO - Opening OrangeHRM
+2026-11-30 20:47:20,164 - INFO - Logging into OrangeHRM
+2026-11-30 20:47:22,886 - INFO - Login successful
+2026-11-30 20:47:22,886 - INFO - Opening PIM module
+2026-11-30 20:47:24,466 - INFO - PIM module opened
+2026-11-30 20:47:24,467 - INFO - Opening Add Employee page
+2026-11-30 20:47:25,852 - INFO - Add Employee page opened
+2026-11-30 20:47:25,852 - INFO - Entering employee names
+2026-11-30 20:47:26,164 - INFO - Employee names entered
+2026-11-30 20:47:26,164 - INFO - Reading generated Employee ID
+2026-11-30 20:47:26,205 - INFO - Generated Employee ID: 0616
+2026-11-30 20:47:26,205 - INFO - Saving employee record
+2026-11-30 20:47:26,307 - INFO - Verifying employee creation
+2026-11-30 20:47:31,664 - INFO - Employee creation verified: 0616
+2026-11-30 20:47:31,822 - INFO - Opening Employee List
+2026-11-30 20:47:32,880 - INFO - Employee List opened successfully
+2026-11-30 20:47:32,880 - INFO - Searching Employee List
+2026-11-30 20:47:33,415 - INFO - Employee ID search submitted: 0616
+2026-11-30 20:47:33,415 - INFO - Waiting for employee search result
+2026-11-30 20:47:34,094 - INFO - Matching employee found: 0616
+2026-11-30 20:47:34,094 - INFO - Extracting Employee List data
+2026-11-30 20:47:34,094 - INFO - Employee data extracted successfully
+2026-11-30 20:47:34,094 - INFO - Verifying extracted employee details
+2026-11-30 20:47:34,094 - INFO - Employee List verification successful
+2026-11-30 20:47:34,157 - INFO - Exporting employee data to CSV
+2026-11-30 20:47:34,179 - INFO - CSV export successful
+2026-11-30 20:47:34,179 - INFO - Automation completed successfully
+2026-11-30 20:47:34,179 - INFO - Starting logout process
+2026-11-30 20:47:36,280 - INFO - Logout successful
+2026-11-30 20:47:36,549 - INFO - Chrome browser closed
+2026-11-30 20:47:36,549 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 20:47:36,555 - INFO - 127.0.0.1 - - [30/Nov/2026 20:47:36] "POST / HTTP/1.1" 200 -
+2026-11-30 20:47:36,618 - INFO - 127.0.0.1 - - [30/Nov/2026 20:47:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 21:47:34,832 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 21:47:34,834 - INFO - Launching Chrome
+2026-11-30 21:47:37,977 - INFO - Opening OrangeHRM
+2026-11-30 21:47:40,725 - INFO - Logging into OrangeHRM
+2026-11-30 21:47:43,434 - INFO - Login successful
+2026-11-30 21:47:43,434 - INFO - Opening PIM module
+2026-11-30 21:47:44,891 - INFO - PIM module opened
+2026-11-30 21:47:44,891 - INFO - Opening Add Employee page
+2026-11-30 21:47:46,156 - INFO - Add Employee page opened
+2026-11-30 21:47:46,156 - INFO - Entering employee names
+2026-11-30 21:47:46,449 - INFO - Employee names entered
+2026-11-30 21:47:46,450 - INFO - Reading generated Employee ID
+2026-11-30 21:47:46,490 - INFO - Generated Employee ID: 0438
+2026-11-30 21:47:46,490 - INFO - Saving employee record
+2026-11-30 21:47:46,595 - INFO - Verifying employee creation
+2026-11-30 21:47:51,932 - INFO - Employee creation verified: 0438
+2026-11-30 21:47:52,070 - INFO - Opening Employee List
+2026-11-30 21:47:53,053 - INFO - Employee List opened successfully
+2026-11-30 21:47:53,053 - INFO - Searching Employee List
+2026-11-30 21:47:53,363 - INFO - Employee ID search submitted: 0438
+2026-11-30 21:47:53,363 - INFO - Waiting for employee search result
+2026-11-30 21:47:53,759 - INFO - Table refreshed. Retrying with fresh elements.
+2026-11-30 21:47:54,419 - INFO - Matching employee found: 0438
+2026-11-30 21:47:54,419 - INFO - Extracting Employee List data
+2026-11-30 21:47:54,419 - INFO - Employee data extracted successfully
+2026-11-30 21:47:54,419 - INFO - Verifying extracted employee details
+2026-11-30 21:47:54,420 - INFO - Employee List verification successful
+2026-11-30 21:47:54,504 - INFO - Exporting employee data to CSV
+2026-11-30 21:47:54,513 - INFO - CSV export successful
+2026-11-30 21:47:54,513 - INFO - Automation completed successfully
+2026-11-30 21:47:54,513 - INFO - Starting logout process
+2026-11-30 21:47:56,140 - INFO - Logout successful
+2026-11-30 21:47:56,315 - INFO - Chrome browser closed
+2026-11-30 21:47:56,315 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 21:47:56,317 - INFO - 127.0.0.1 - - [30/Nov/2026 21:47:56] "POST / HTTP/1.1" 200 -
+2026-11-30 21:47:56,338 - INFO - 127.0.0.1 - - [30/Nov/2026 21:47:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 21:57:07,791 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 21:57:07,793 - INFO - Launching Chrome
+2026-11-30 21:57:10,378 - INFO - Opening OrangeHRM
+2026-11-30 21:57:13,243 - INFO - Logging into OrangeHRM
+2026-11-30 21:57:17,728 - INFO - Login successful
+2026-11-30 21:57:17,729 - INFO - Opening PIM module
+2026-11-30 21:57:19,299 - INFO - PIM module opened
+2026-11-30 21:57:19,299 - INFO - Opening Add Employee page
+2026-11-30 21:57:21,143 - INFO - Add Employee page opened
+2026-11-30 21:57:21,144 - INFO - Entering employee names
+2026-11-30 21:57:21,620 - INFO - Employee names entered
+2026-11-30 21:57:21,621 - INFO - Reading generated Employee ID
+2026-11-30 21:57:21,662 - INFO - Generated Employee ID: 0457
+2026-11-30 21:57:21,662 - INFO - Saving employee record
+2026-11-30 21:57:21,800 - INFO - Verifying employee creation
+2026-11-30 21:57:28,112 - INFO - Employee creation verified: 0457
+2026-11-30 21:57:28,221 - INFO - Opening Employee List
+2026-11-30 21:57:29,189 - INFO - Employee List opened successfully
+2026-11-30 21:57:29,189 - INFO - Searching Employee List
+2026-11-30 21:57:29,406 - INFO - Employee ID search submitted: 0457
+2026-11-30 21:57:29,406 - INFO - Waiting for employee search result
+2026-11-30 21:57:30,085 - INFO - Matching employee found: 0457
+2026-11-30 21:57:30,085 - INFO - Extracting Employee List data
+2026-11-30 21:57:30,085 - INFO - Employee data extracted successfully
+2026-11-30 21:57:30,085 - INFO - Verifying extracted employee details
+2026-11-30 21:57:30,085 - INFO - Employee List verification successful
+2026-11-30 21:57:30,153 - INFO - Exporting employee data to CSV
+2026-11-30 21:57:30,159 - INFO - CSV export successful
+2026-11-30 21:57:30,159 - INFO - Automation completed successfully
+2026-11-30 21:57:30,159 - INFO - Starting logout process
+2026-11-30 21:57:31,820 - INFO - Logout successful
+2026-11-30 21:57:32,099 - INFO - Chrome browser closed
+2026-11-30 21:57:32,100 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 21:57:32,101 - INFO - 127.0.0.1 - - [30/Nov/2026 21:57:32] "POST / HTTP/1.1" 200 -
+2026-11-30 21:57:32,166 - INFO - 127.0.0.1 - - [30/Nov/2026 21:57:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 21:58:20,861 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 21:58:20,861 - INFO - Launching Chrome
+2026-11-30 21:58:23,165 - INFO - Opening OrangeHRM
+2026-11-30 21:58:25,986 - INFO - Logging into OrangeHRM
+2026-11-30 21:58:28,933 - INFO - Login successful
+2026-11-30 21:58:28,933 - INFO - Opening PIM module
+2026-11-30 21:58:32,733 - INFO - PIM module opened
+2026-11-30 21:58:32,733 - INFO - Opening Add Employee page
+2026-11-30 21:58:34,498 - INFO - Add Employee page opened
+2026-11-30 21:58:34,498 - INFO - Entering employee names
+2026-11-30 21:58:34,793 - INFO - Employee names entered
+2026-11-30 21:58:34,794 - INFO - Reading generated Employee ID
+2026-11-30 21:58:34,831 - INFO - Generated Employee ID: 0471
+2026-11-30 21:58:34,831 - INFO - Saving employee record
+2026-11-30 21:58:34,926 - INFO - Verifying employee creation
+2026-11-30 21:58:40,304 - INFO - Employee creation verified: 0471
+2026-11-30 21:58:40,443 - INFO - Opening Employee List
+2026-11-30 21:58:42,013 - INFO - Employee List opened successfully
+2026-11-30 21:58:42,013 - INFO - Searching Employee List
+2026-11-30 21:58:42,291 - INFO - Employee ID search submitted: 0471
+2026-11-30 21:58:42,292 - INFO - Waiting for employee search result
+2026-11-30 21:58:43,424 - INFO - Table refreshed. Retrying with fresh elements.
+2026-11-30 21:58:44,050 - INFO - Matching employee found: 0471
+2026-11-30 21:58:44,050 - INFO - Extracting Employee List data
+2026-11-30 21:58:44,050 - INFO - Employee data extracted successfully
+2026-11-30 21:58:44,050 - INFO - Verifying extracted employee details
+2026-11-30 21:58:44,050 - INFO - Employee List verification successful
+2026-11-30 21:58:44,122 - INFO - Exporting employee data to CSV
+2026-11-30 21:58:44,126 - INFO - CSV export successful
+2026-11-30 21:58:44,126 - INFO - Automation completed successfully
+2026-11-30 21:58:44,126 - INFO - Starting logout process
+2026-11-30 21:58:49,160 - INFO - Logout successful
+2026-11-30 21:58:49,304 - INFO - Chrome browser closed
+2026-11-30 21:58:49,304 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 21:58:49,305 - INFO - 127.0.0.1 - - [30/Nov/2026 21:58:49] "POST / HTTP/1.1" 200 -
+2026-11-30 21:58:49,332 - INFO - 127.0.0.1 - - [30/Nov/2026 21:58:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:07:52,768 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 22:07:52,768 - INFO - Launching Chrome
+2026-11-30 22:07:55,448 - INFO - Opening OrangeHRM
+2026-11-30 22:07:59,403 - INFO - Logging into OrangeHRM
+2026-11-30 22:08:02,091 - INFO - Login successful
+2026-11-30 22:08:02,091 - INFO - Opening PIM module
+2026-11-30 22:08:03,698 - INFO - PIM module opened
+2026-11-30 22:08:03,698 - INFO - Opening Add Employee page
+2026-11-30 22:08:05,073 - INFO - Add Employee page opened
+2026-11-30 22:08:05,074 - INFO - Entering employee names
+2026-11-30 22:08:05,424 - INFO - Employee names entered
+2026-11-30 22:08:05,424 - INFO - Reading generated Employee ID
+2026-11-30 22:08:05,464 - INFO - Generated Employee ID: 0486
+2026-11-30 22:08:05,464 - INFO - Saving employee record
+2026-11-30 22:08:05,570 - INFO - Verifying employee creation
+2026-11-30 22:08:10,955 - INFO - Employee creation verified: 0486
+2026-11-30 22:08:11,080 - INFO - Opening Employee List
+2026-11-30 22:08:12,127 - INFO - Employee List opened successfully
+2026-11-30 22:08:12,127 - INFO - Searching Employee List
+2026-11-30 22:08:12,471 - INFO - Employee ID search submitted: 0486
+2026-11-30 22:08:12,471 - INFO - Waiting for employee search result
+2026-11-30 22:08:13,213 - INFO - Matching employee found: 0486
+2026-11-30 22:08:13,213 - INFO - Extracting Employee List data
+2026-11-30 22:08:13,213 - INFO - Employee data extracted successfully
+2026-11-30 22:08:13,213 - INFO - Verifying extracted employee details
+2026-11-30 22:08:13,213 - INFO - Employee List verification successful
+2026-11-30 22:08:13,291 - INFO - Exporting employee data to CSV
+2026-11-30 22:08:13,304 - INFO - CSV export successful
+2026-11-30 22:08:13,304 - INFO - Automation completed successfully
+2026-11-30 22:08:13,304 - INFO - Starting logout process
+2026-11-30 22:08:15,456 - INFO - Logout successful
+2026-11-30 22:08:15,729 - INFO - Chrome browser closed
+2026-11-30 22:08:15,729 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 22:08:15,731 - INFO - 127.0.0.1 - - [30/Nov/2026 22:08:15] "POST / HTTP/1.1" 200 -
+2026-11-30 22:08:15,762 - INFO - 127.0.0.1 - - [30/Nov/2026 22:08:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:08:38,742 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 22:08:38,742 - INFO - Launching Chrome
+2026-11-30 22:08:41,085 - INFO - Opening OrangeHRM
+2026-11-30 22:08:43,906 - INFO - Logging into OrangeHRM
+2026-11-30 22:08:51,372 - INFO - Login successful
+2026-11-30 22:08:51,372 - INFO - Opening PIM module
+2026-11-30 22:08:57,595 - INFO - PIM module opened
+2026-11-30 22:08:57,595 - INFO - Opening Add Employee page
+2026-11-30 22:09:00,356 - INFO - Add Employee page opened
+2026-11-30 22:09:00,357 - INFO - Entering employee names
+2026-11-30 22:09:00,643 - INFO - Employee names entered
+2026-11-30 22:09:00,643 - INFO - Reading generated Employee ID
+2026-11-30 22:09:00,687 - INFO - Generated Employee ID: 0491
+2026-11-30 22:09:00,687 - INFO - Saving employee record
+2026-11-30 22:09:01,580 - INFO - Verifying employee creation
+2026-11-30 22:09:11,843 - INFO - Employee creation verified: 0491
+2026-11-30 22:09:11,961 - INFO - Opening Employee List
+2026-11-30 22:09:15,748 - INFO - Employee List opened successfully
+2026-11-30 22:09:15,748 - INFO - Searching Employee List
+2026-11-30 22:09:16,041 - INFO - Employee ID search submitted: 0491
+2026-11-30 22:09:16,041 - INFO - Waiting for employee search result
+2026-11-30 22:09:18,036 - INFO - Table refreshed. Retrying with fresh elements.
+2026-11-30 22:09:18,668 - INFO - Matching employee found: 0491
+2026-11-30 22:09:18,668 - INFO - Extracting Employee List data
+2026-11-30 22:09:18,668 - INFO - Employee data extracted successfully
+2026-11-30 22:09:18,668 - INFO - Verifying extracted employee details
+2026-11-30 22:09:18,668 - INFO - Employee List verification successful
+2026-11-30 22:09:18,737 - INFO - Exporting employee data to CSV
+2026-11-30 22:09:18,744 - INFO - CSV export successful
+2026-11-30 22:09:18,744 - INFO - Automation completed successfully
+2026-11-30 22:09:18,745 - INFO - Starting logout process
+2026-11-30 22:09:23,319 - INFO - Logout successful
+2026-11-30 22:09:23,656 - INFO - Chrome browser closed
+2026-11-30 22:09:23,656 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 22:09:23,658 - INFO - 127.0.0.1 - - [30/Nov/2026 22:09:23] "POST / HTTP/1.1" 200 -
+2026-11-30 22:09:23,684 - INFO - 127.0.0.1 - - [30/Nov/2026 22:09:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:15:12,853 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 22:15:12,854 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 22:16:00,268 - INFO - ========== AUTOMATION STARTED ==========
+2026-11-30 22:16:00,268 - INFO - Launching Chrome
+2026-11-30 22:16:02,520 - INFO - Opening OrangeHRM
+2026-11-30 22:16:06,602 - INFO - Logging into OrangeHRM
+2026-11-30 22:16:09,258 - INFO - Login successful
+2026-11-30 22:16:09,258 - INFO - Opening PIM module
+2026-11-30 22:16:10,818 - INFO - PIM module opened
+2026-11-30 22:16:10,818 - INFO - Opening Add Employee page
+2026-11-30 22:16:12,381 - INFO - Add Employee page opened
+2026-11-30 22:16:12,381 - INFO - Entering employee names
+2026-11-30 22:16:12,666 - INFO - Employee names entered
+2026-11-30 22:16:12,667 - INFO - Reading generated Employee ID
+2026-11-30 22:16:12,700 - INFO - Generated Employee ID: 0506
+2026-11-30 22:16:12,701 - INFO - Saving employee record
+2026-11-30 22:16:12,795 - INFO - Verifying employee creation
+2026-11-30 22:16:18,157 - INFO - Employee creation verified: 0506
+2026-11-30 22:16:18,283 - INFO - Opening Employee List
+2026-11-30 22:16:19,310 - INFO - Employee List opened successfully
+2026-11-30 22:16:19,311 - INFO - Searching Employee List
+2026-11-30 22:16:19,644 - INFO - Employee ID search submitted: 0506
+2026-11-30 22:16:19,645 - INFO - Waiting for employee search result
+2026-11-30 22:16:20,342 - INFO - Matching employee found: 0506
+2026-11-30 22:16:20,342 - INFO - Extracting Employee List data
+2026-11-30 22:16:20,342 - INFO - Employee data extracted successfully
+2026-11-30 22:16:20,342 - INFO - Verifying extracted employee details
+2026-11-30 22:16:20,342 - INFO - Employee List verification successful
+2026-11-30 22:16:20,413 - INFO - Exporting employee data to CSV
+2026-11-30 22:16:20,421 - INFO - CSV export successfully at: /Users/shahulhameed/Desktop/OrangeHRM_Automation/outputs/employee_data.csv
+2026-11-30 22:16:20,422 - INFO - Automation completed successfully
+2026-11-30 22:16:20,422 - INFO - Starting logout process
+2026-11-30 22:16:22,093 - INFO - Logout successful
+2026-11-30 22:16:22,270 - INFO - Chrome browser closed
+2026-11-30 22:16:22,270 - INFO - ========== AUTOMATION FINISHED ==========
+2026-11-30 22:16:22,285 - INFO - 127.0.0.1 - - [30/Nov/2026 22:16:22] "POST / HTTP/1.1" 200 -
+2026-11-30 22:16:22,316 - INFO - 127.0.0.1 - - [30/Nov/2026 22:16:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:20:38,727 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 22:20:38,727 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 22:20:46,715 - INFO - 127.0.0.1 - - [30/Nov/2026 22:20:46] "GET / HTTP/1.1" 200 -
+2026-11-30 22:20:46,745 - INFO - 127.0.0.1 - - [30/Nov/2026 22:20:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:21:17,281 - INFO - Automation started
+2026-11-30 22:21:26,142 - INFO - Login successful
+2026-11-30 22:21:37,488 - INFO - CSV saved: /Users/shahulhameed/Desktop/OrangeHRM_Automation/outputs/employee_data.csv
+2026-11-30 22:21:37,488 - INFO - Automation completed successfully
+2026-11-30 22:21:39,299 - INFO - Logout successful
+2026-11-30 22:21:39,551 - INFO - Chrome closed
+2026-11-30 22:21:39,560 - INFO - 127.0.0.1 - - [30/Nov/2026 22:21:39] "POST / HTTP/1.1" 200 -
+2026-11-30 22:21:39,615 - INFO - 127.0.0.1 - - [30/Nov/2026 22:21:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:24:02,177 - INFO - 127.0.0.1 - - [30/Nov/2026 22:24:02] "GET / HTTP/1.1" 200 -
+2026-11-30 22:24:02,197 - INFO - 127.0.0.1 - - [30/Nov/2026 22:24:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:24:21,255 - INFO - Automation started
+2026-11-30 22:24:28,670 - INFO - Login successful
+2026-11-30 22:24:39,339 - INFO - CSV saved: /Users/shahulhameed/Desktop/OrangeHRM_Automation/outputs/employee_data.csv
+2026-11-30 22:24:39,339 - INFO - Automation completed successfully
+2026-11-30 22:24:41,338 - INFO - Logout successful
+2026-11-30 22:24:41,513 - INFO - Chrome closed
+2026-11-30 22:24:41,514 - INFO - 127.0.0.1 - - [30/Nov/2026 22:24:41] "POST / HTTP/1.1" 200 -
+2026-11-30 22:24:41,541 - INFO - 127.0.0.1 - - [30/Nov/2026 22:24:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:26:32,909 - INFO - 127.0.0.1 - - [30/Nov/2026 22:26:32] "GET / HTTP/1.1" 200 -
+2026-11-30 22:26:32,936 - INFO - 127.0.0.1 - - [30/Nov/2026 22:26:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:27:11,241 - INFO - 127.0.0.1 - - [30/Nov/2026 22:27:11] "GET / HTTP/1.1" 200 -
+2026-11-30 22:27:11,269 - INFO - 127.0.0.1 - - [30/Nov/2026 22:27:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:27:17,299 - INFO - 127.0.0.1 - - [30/Nov/2026 22:27:17] "GET / HTTP/1.1" 200 -
+2026-11-30 22:27:17,324 - INFO - 127.0.0.1 - - [30/Nov/2026 22:27:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:27:47,185 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-30 22:27:47,185 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 22:27:58,834 - INFO - 127.0.0.1 - - [30/Nov/2026 22:27:58] "GET / HTTP/1.1" 200 -
+2026-11-30 22:27:58,862 - INFO - 127.0.0.1 - - [30/Nov/2026 22:27:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:28:20,474 - INFO - Automation started
+2026-11-30 22:28:28,655 - INFO - Login successful
+2026-11-30 22:28:40,460 - INFO - CSV saved: /Users/shahulhameed/Desktop/OrangeHRM_Automation/outputs/employee_data.csv
+2026-11-30 22:28:40,460 - INFO - Automation completed successfully
+2026-11-30 22:28:42,672 - INFO - Logout successful
+2026-11-30 22:28:42,924 - INFO - Chrome closed
+2026-11-30 22:28:42,928 - INFO - 127.0.0.1 - - [30/Nov/2026 22:28:42] "POST / HTTP/1.1" 200 -
+2026-11-30 22:28:42,962 - INFO - 127.0.0.1 - - [30/Nov/2026 22:28:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:32:01,736 - INFO - 127.0.0.1 - - [30/Nov/2026 22:32:01] "GET / HTTP/1.1" 200 -
+2026-11-30 22:32:01,760 - INFO - 127.0.0.1 - - [30/Nov/2026 22:32:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:33:54,717 - INFO - Automation started
+2026-11-30 22:34:04,635 - INFO - Login successful
+2026-11-30 22:34:16,432 - INFO - CSV saved: /Users/shahulhameed/Desktop/OrangeHRM_Automation/outputs/employee_data.csv
+2026-11-30 22:34:16,432 - INFO - Automation completed successfully
+2026-11-30 22:34:18,025 - INFO - Logout successful
+2026-11-30 22:34:18,235 - INFO - Chrome closed
+2026-11-30 22:34:18,237 - INFO - 127.0.0.1 - - [30/Nov/2026 22:34:18] "POST / HTTP/1.1" 200 -
+2026-11-30 22:34:18,257 - INFO - 127.0.0.1 - - [30/Nov/2026 22:34:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:41:12,461 - INFO - 127.0.0.1 - - [30/Nov/2026 22:41:12] "GET / HTTP/1.1" 200 -
+2026-11-30 22:41:12,493 - INFO - 127.0.0.1 - - [30/Nov/2026 22:41:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-11-30 22:41:33,288 - INFO - Automation started
+2026-11-30 22:41:41,599 - INFO - Login successful
+2026-11-30 22:41:52,660 - INFO - CSV saved: /Users/shahulhameed/Desktop/OrangeHRM_Automation/outputs/employee_data.csv
+2026-11-30 22:41:52,660 - INFO - Automation completed successfully
+2026-11-30 22:41:54,656 - INFO - Logout successful
+2026-11-30 22:41:54,843 - INFO - Chrome closed
+2026-11-30 22:41:54,845 - INFO - 127.0.0.1 - - [30/Nov/2026 22:41:54] "POST / HTTP/1.1" 200 -
+2026-11-30 22:41:54,867 - INFO - 127.0.0.1 - - [30/Nov/2026 22:41:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

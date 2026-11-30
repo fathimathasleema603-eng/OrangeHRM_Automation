@@ -18,11 +18,5 @@ env/
 # macOS
 .DS_Store
 
-# Logs
-*.log
 
-# Generated files
-screenshots/
-logs/
-outputs/
 
