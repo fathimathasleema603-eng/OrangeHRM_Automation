@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #263247;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #718096;
+}
+
+.card, .result-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #172b4d;
+}
+
+h3 {
+    margin: 20px 0 12px;
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d6dce5;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2864dc;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #2457c5;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #17449f;
+}
+
+.result-card p {
+    margin: 10px 0;
+}
+
+.success {
+    color: #13834b;
+}
+
+.failure {
+    color: #d32f2f;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+th, td {
+    border: 1px solid #e1e5ec;
+    padding: 11px;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    background: #edf2fa;
+}
+
+.csv-message {
+    color: #13834b;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8993a3;
+    font-size: 13px;
+}

@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPA Employee Automation</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>RPA Employee Automation</h1>
+        <p>OrangeHRM Dashboard-Driven Automation System</p>
+    </header>
+
+    <form method="POST">
+
+        <!-- LOGIN CREDENTIALS -->
+
+        <section class="card">
+
+            <h2>Login Credentials</h2>
+
+            <label>Username *</label>
+            <input type="text"
+                   name="username"
+                   placeholder="Enter username"
+                   
+                   required>
+
+            <label>Password *</label>
+            <input type="password"
+                   name="password"
+                   placeholder="Enter password"
+                   required>
+
+        </section>
+
+
+        <!-- EMPLOYEE DETAILS -->
+
+        <section class="card">
+
+            <h2>Employee Details</h2>
+
+            <label>First Name *</label>
+            <input type="text"
+                   name="first_name"
+                   placeholder="Enter first name"
+                   required>
+
+            <label>Middle Name</label>
+            <input type="text"
+                   name="middle_name"
+                   placeholder="Enter middle name">
+
+            <label>Last Name *</label>
+            <input type="text"
+                   name="last_name"
+                   placeholder="Enter last name"
+                   required>
+
+            <p class="csv-message">
+                Employee ID will be generated automatically
+                by OrangeHRM.
+            </p>
+
+        </section>
+
+
+        <!-- SUBMIT BUTTON -->
+
+        <button type="submit" class="submit-btn">
+            Submit
+        </button>
+
+    </form>
+
+
+    <!-- AUTOMATION RESULTS -->
+
+    {% if result %}
+
+    <section class="result-card">
+
+        <h2> Results</h2>
+
+        <h3 class="{{ 'success' if result.status == 'Success' else 'failure' }}">
+            {{ result.status }}
+        </h3>
+
+        <p>{{ result.message }}</p>
+
+
+        <!-- INSERTED EMPLOYEE DETAILS -->
+
+        {% if result.employee %}
+
+        <h3>Inserted Employee Details</h3>
+
+        <table>
+
+            <tr>
+                <th>Field</th>
+                <th>Value</th>
+            </tr>
+
+            {% for key, value in result.employee.items() %}
+
+            <tr>
+                <td>{{ key }}</td>
+                <td>{{ value if value else '-' }}</td>
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+        {% endif %}
+
+
+        <!-- EXTRACTED EMPLOYEE DATA -->
+
+        {% if result.employees %}
+
+        <h3>Extracted Employee Data</h3>
+
+        <table>
+
+            <tr>
+                {% for key in result.employees[0].keys() %}
+                <th>{{ key }}</th>
+                {% endfor %}
+            </tr>
+
+            {% for employee in result.employees %}
+
+            <tr>
+                {% for value in employee.values() %}
+                <td>{{ value }}</td>
+                {% endfor %}
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+        <p class="csv-message">
+            CSV file: outputs/employee_data.csv
+        </p>
+
+        {% endif %}
+
+    </section>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
